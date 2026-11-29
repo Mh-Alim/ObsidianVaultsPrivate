@@ -1,0 +1,37 @@
+<mxfile host="127.0.0.1">
+  <diagram id="0" name="Page-1">
+    <mxGraphModel dx="1693" dy="1681" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ow4abZUud4m30lXRlmgB-13" parent="1" style="whiteSpace=wrap;html=1;" value="Entities&lt;div&gt;- ParkingLot&lt;/div&gt;&lt;div&gt;- ParkingFloor&lt;/div&gt;&lt;div&gt;- Spot&lt;/div&gt;&lt;div&gt;- Vehicle&lt;/div&gt;&lt;div&gt;- EntryGate&lt;/div&gt;&lt;div&gt;- ExitGate&lt;/div&gt;&lt;div&gt;- Ticket&lt;/div&gt;&lt;div&gt;- Payment&lt;/div&gt;" vertex="1">
+          <mxGeometry height="190" width="210" x="-50" y="-130" as="geometry" />
+        </mxCell>
+        <mxCell id="ow4abZUud4m30lXRlmgB-22" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&amp;lt;&amp;lt;abstract&amp;gt;&amp;gt; Vehicle" vertex="1">
+          <mxGeometry height="86" width="220" x="90" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="ow4abZUud4m30lXRlmgB-23" parent="ow4abZUud4m30lXRlmgB-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ registerationNumber: string" vertex="1">
+          <mxGeometry height="26" width="220" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ow4abZUud4m30lXRlmgB-24" parent="ow4abZUud4m30lXRlmgB-22" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="220" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="ow4abZUud4m30lXRlmgB-25" parent="ow4abZUud4m30lXRlmgB-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ getType(): VechileType" vertex="1">
+          <mxGeometry height="26" width="220" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ow4abZUud4m30lXRlmgB-26" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Car" vertex="1">
+          <mxGeometry height="86" width="160" x="-50" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="ow4abZUud4m30lXRlmgB-27" parent="ow4abZUud4m30lXRlmgB-26" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ field: type" vertex="1">
+          <mxGeometry height="26" width="160" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ow4abZUud4m30lXRlmgB-28" parent="ow4abZUud4m30lXRlmgB-26" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="160" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="ow4abZUud4m30lXRlmgB-29" parent="ow4abZUud4m30lXRlmgB-26" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ method(type): type" vertex="1">
+          <mxGeometry height="26" width="160" y="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
